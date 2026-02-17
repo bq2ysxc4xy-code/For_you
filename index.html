@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For You 💖</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    background: linear-gradient(135deg,#ffd6ec,#ffe6f5,#ffcce6);
+    font-family: Arial, Helvetica, sans-serif;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:40px;
+}
+
+h1, h2{
+    color:#d1006e;
+}
+
+p{
+    font-size:22px;
+    color:#6b0038;
+    line-height:1.8;
+}
+
+button{
+    padding:15px 30px;
+    font-size:18px;
+    border:none;
+    border-radius:30px;
+    margin:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.yes{
+    background:#ff4da6;
+    color:white;
+}
+
+.no{
+    background:#333;
+    color:white;
+    position:absolute;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+.page{ display:none; }
+.active{ display:block; }
+
+img{ border-radius:20px; margin-top:20px; }
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- PAGE 1 -->
+<div id="page1" class="page active">
+<h1>i made this for u bash t3rfi how loved u are 💖<br>
+w b tabi3t l7al shkon aktar wahd taybgheek ya toraa 😉</h1>
+<button class="yes" onclick="nextPage(2)">Ziaaaad 💕</button>
+<button class="no" id="no1">Shi wahed akhor 😏</button>
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2" class="page">
+<h1>do u know what comes in my mind when i see ur eyes? 👀</h1>
+<button class="yes" onclick="nextPage(3)">what 😌</button>
+</div>
+
+<!-- PAGE 3 -->
+<div id="page3" class="page">
+<p>
+لِعَينَيِكِ ما يَلقى الفُؤَادُ وَما لَقي  
+وَلِلحُبِّ ما لَم يَبقَ مِنْي وَما بَقي  
+وَمِا كُنتُ مِمَّن يَدخُلُ العِشِقُ قَلبَهُ  
+وَلَكِن مَن يُبصِر جُفونَكِ يَعشَقٍ
+</p>
+<button class="yes" onclick="nextPage(4)">Continue 💕</button>
+</div>
+
+<!-- PAGE 4 -->
+<div id="page4" class="page">
+<h1>ur eyes is my weakness 😩<br>so mzl bzzaf tbghi tshofi?</h1>
+<button class="yes" onclick="nextPage(5)">Yesss 😌</button>
+<button class="no" id="no2">No 🙈</button>
+</div>
+
+<!-- PAGE 5 -->
+<div id="page5" class="page">
+<p>لِعَيْنَيْكِ سَامَحْتُ هَذَا الزَّمَانَ ... (poem continues)</p>
+<button class="yes" onclick="nextPage(6)">What next? 💖</button>
+<button class="no">Stop 😢</button>
+</div>
+
+<!-- PAGE 6 -->
+<div id="page6" class="page">
+<h1>do u know how obsessed am i w u? 😏</h1>
+<button class="yes" onclick="nextPage(7)">Show me 😌</button>
+<button class="no">Ima block u 😒</button>
+</div>
+
+<!-- PAGE 7 -->
+<div id="page7" class="page">
+<p>
+إن كنتِ شمسًا ، فأنا الفجرُ ألقاكِ... 🌅
+</p>
+<button class="yes" onclick="nextPage(8)">Continue 💕</button>
+</div>
+
+<!-- PAGE 8 -->
+<div id="page8" class="page">
+<p>
+يا عابراً في الروحِ ليتكَ تهتدي... 💌
+</p>
+<button class="yes" onclick="nextPage(9)">Continue 💖</button>
+</div>
+
+<!-- PAGE 9 -->
+<div id="page9" class="page">
+<p>
+قَمَرٌ تَفَرَّدَ بالمَحاسِن كلها 🌙
+</p>
+<button class="yes" onclick="nextPage(10)">Continue 💕</button>
+</div>
+
+<!-- PAGE 10 -->
+<div id="page10" class="page">
+<h1>shkon heyaa ahsan bent f denya? 😌</h1>
+<button class="yes" onclick="nextPage(11)">Anaaa anaaaa 😍</button>
+</div>
+
+<!-- PAGE 11 -->
+<div id="page11" class="page">
+<h1>anaa shhaaal kanbgheeeekk w nmot elik 💖</h1>
+<button class="yes" onclick="nextPage(12)">Bzzzzaaaffff 😭💕</button>
+<button class="no" id="no3">Shwia 🤨</button>
+</div>
+
+<!-- PAGE 12 -->
+<div id="page12" class="page">
+<h1>braavooo elik wsslti hta lehna 😌<br>3jbk hadshi?</h1>
+<button class="yes" onclick="nextPage(13)">Ah pleasse 😭</button>
+<button class="no">Sf baraka 😢</button>
+</div>
+
+<!-- PAGE 13 -->
+<div id="page13" class="page">
+<h1>tstahli akbaar kisss fl3alam 💋🌹</h1>
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="300">
+<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Red_rose.jpg/320px-Red_rose.jpg" width="250">
+<button class="yes" onclick="nextPage(14)">Continue 💖</button>
+</div>
+
+<!-- PAGE 14 -->
+<div id="page14" class="page">
+<p>
+i know its too late but i just want you to know that im so proud of u...
+(حطي هنا الرسالة الطويلة كاملة ديالك بلا ما تبدلي والو)
+</p>
+<h2>by byy i love u 💔</h2>
+</div>
+
+</div>
+
+<script>
+function nextPage(num){
+    let pages=document.getElementsByClassName("page");
+    for(let i=0;i<pages.length;i++){
+        pages[i].classList.remove("active");
+    }
+    document.getElementById("page"+num).classList.add("active");
+}
+
+function move(btn){
+    btn.style.top=Math.random()*80+"vh";
+    btn.style.left=Math.random()*80+"vw";
+}
+
+document.getElementById("no1").addEventListener("mouseover",function(){move(this);});
+document.getElementById("no2").addEventListener("mouseover",function(){move(this);});
+document.getElementById("no3").addEventListener("mouseover",function(){move(this);});
+</script>
+
+</body>
+</html>
